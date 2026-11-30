@@ -5,7 +5,7 @@ let chickens = [
   {
     name: "Kiké",
     breed: "Rhode Island Red",
-    image: "images/chickens/kike.png",
+    image: "kike.png",
     type: "Rooster",
     color: "Red",
     personality: "Head rooster, nice to people but touch shy.",
@@ -14,7 +14,7 @@ let chickens = [
   {
     name: "Mr. Buff",
     breed: "Buff Orpington",
-    image: "images/chickens/mrbuff.png",
+    image: "mrbuff.png",
     type: "Rooster",
     color: "Buff / golden",
     personality: "Rooster at the bottom of chain of command. Shy, but likes to be hand fed.",
@@ -23,7 +23,7 @@ let chickens = [
   {
     name: "Gooch",
     breed: "Polish",
-    image: "images/chickens/goochking.png",
+    image: "goochking.png",
     type: "Rooster",
     color: "Splash coloring with black streaks",
     personality: "Rooster in the middle of chain of command. Looks funny when he does anything, and is very aggressive towards people's shoes.",
@@ -40,7 +40,7 @@ let chickens = [
   {
     name: "White Hen",
     breed: "Austra White",
-    image: "images/chickens/whne.png",
+    image: "whne.png",
     type: "2 Hens",
     color: "White",
     personality: "Shy to people, enjoys being pet.",
