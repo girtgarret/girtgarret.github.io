@@ -5,7 +5,7 @@ let chickens = [
   {
     name: "Kiké",
     breed: "Rhode Island Red",
-    image: "kike.png",
+    image: "/kike.png",
     type: "Rooster",
     color: "Red",
     personality: "Head rooster, nice to people but touch shy.",
@@ -14,7 +14,7 @@ let chickens = [
   {
     name: "Mr. Buff",
     breed: "Buff Orpington",
-    image: "mrbuff.png",
+    image: "/mrbuff.png",
     type: "Rooster",
     color: "Buff / golden",
     personality: "Rooster at the bottom of chain of command. Shy, but likes to be hand fed.",
@@ -23,36 +23,38 @@ let chickens = [
   {
     name: "Gooch",
     breed: "Polish",
-    image: "goochking.png",
+    image: "/goochking.png",
     type: "Rooster",
     color: "Splash coloring with black streaks",
-    personality: "Rooster in the middle of chain of command. Looks funny when he does anything, and is very aggressive towards people's shoes.",
+    personality: "Rooster in the middle of chain of command. Looks funny when he does anything, and is very aggressive towards people's shoes. Third wave chicken.",
     description: "All white with little black streaks, and a big bald spot on his head. Third wave chicken."
   },
   {
-    name: "Easter Egger",
+    name: "Easter Egger Hens",
     breed: "Easter Egger",
+    image: "/eehen.jpg",
     type: "3 Hens",
-    color: "Add color details",
-    personality: "Add information about this chicken's personality.",
-    description: "An Easter Egger hen in my flock."
+    color: "Black, brown, orange mix",
+    personality: "Very shy and will do anything to escape a snug, usually hang out together.",
+    description: "Some of the most uniquely colored hens, with different features and feather colors. One with a beard, one without, and one with an almost lavender color. Third wave chicken."
   },
   {
-    name: "White Hen",
+    name: "White Hens",
     breed: "Austra White",
-    image: "whne.png",
+    image: "/whne.png",
     type: "2 Hens",
     color: "White",
-    personality: "Shy to people, enjoys being pet.",
-    description: "Sleek and quick looking, is quick. Oldest chickens in the flock. First wave chicken."
+    personality: "Shy to people, enjoys being pet. Attached by the hip to each other, never go anywhere without.",
+    description: "Sleek and quick looking, is quick. Oldest chickens in the flock. First wave chicken. White with a few black spots."
   },
   {
     name: "Black Sex-Link Hens",
     breed: "Black sex-link",
-    type: "Hens",
+    image: "/bslhen.jpg",
+    type: "3 Hens",
     color: "Black",
-    personality: "Add information about these chickens.",
-    description: "A group page for the black sex-link hens."
+    personality: "Love to bite people, and somehow find the most painful spots. Very snuggly if you pick them up. Exclusive black hen club. Second wave chicken.",
+    description: "Entirely black with a few streaks of brown on their backs."
   }
 ];
 
