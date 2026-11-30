@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Chicken Wiki</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>My Chicken Wiki</h1>
+    <p>A little encyclopedia about my flock</p>
+  </header>
+
+  <nav>
+    <button onclick="showDirectory()">All Chickens</button>
+    <button onclick="showAbout()">About This Wiki</button>
+  </nav>
+
+  <main>
+    <section id="directoryPage">
+      <h2>Meet the Flock</h2>
+      <p class="intro">Click on a chicken to learn more about them.</p>
+      <div id="chickenList" class="chicken-grid"></div>
+    </section>
+
+    <section id="profilePage" style="display:none">
+      <button class="back-button" onclick="showDirectory()">← Back to all chickens</button>
+      <div id="profile"></div>
+    </section>
+
+    <section id="aboutPage" style="display:none">
+      <h2>About This Wiki</h2>
+      <p>This website is a personal wiki about my chickens. It contains information about the birds in my flock, including their breeds, appearances, and personalities.</p>
+      <p>This is a view-only website. I update the chicken information myself.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>My Chicken Wiki · Personal Website</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
