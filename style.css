@@ -128,3 +128,125 @@ footer {
     border-radius: 8px;
     margin-bottom: 10px;
 }
+
+/* Navigation link used to move between the wiki's HTML pages. */
+.nav-link {
+  display: inline-block;
+  color: #405a3d;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 16px;
+  margin: 4px;
+  border-radius: 4px;
+}
+
+.nav-link:hover,
+.nav-link[aria-current="page"] {
+  background: #cbd8c5;
+}
+
+/* Chicken task checklist page. */
+.task-progress {
+  background: #fafbf8;
+  border: 1px solid #dfe5da;
+  border-radius: 6px;
+  padding: 16px;
+  margin: 0 0 18px;
+}
+
+.task-progress-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: #405a3d;
+  margin-bottom: 10px;
+}
+
+.progress-track {
+  height: 12px;
+  background: #e5eadf;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  width: 0%;
+  height: 100%;
+  background: #718b68;
+  border-radius: 999px;
+  transition: width 180ms ease;
+}
+
+.task-list {
+  display: grid;
+  gap: 10px;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 16px;
+  background: #fafbf8;
+  border: 1px solid #dfe5da;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 150ms ease, border-color 150ms ease;
+}
+
+.task-item:hover {
+  background: #edf2e9;
+  border-color: #8da287;
+}
+
+.task-item input {
+  width: 19px;
+  height: 19px;
+  accent-color: #526b4f;
+  cursor: pointer;
+  flex: 0 0 auto;
+}
+
+.task-name {
+  color: #303b30;
+  line-height: 1.4;
+}
+
+.task-item input:checked + .task-checkmark + .task-name {
+  color: #788477;
+  text-decoration: line-through;
+}
+
+.task-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.task-actions button {
+  margin: 0;
+}
+
+.save-status,
+.task-note {
+  color: #667366;
+  font-size: 13px;
+}
+
+.task-note {
+  line-height: 1.5;
+  margin-top: 16px;
+}
+
+@media (max-width: 600px) {
+  .task-progress-top {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .task-item {
+    padding: 13px;
+  }
+}
