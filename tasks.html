@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chicken Tasks | My Chicken Wiki</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Chicken Tasks</h1>
+    <p>A simple daily checklist for taking care of the flock</p>
+  </header>
+
+  <nav>
+    <a class="nav-link" href="index.html">All Chickens</a>
+    <a class="nav-link" href="tasks.html" aria-current="page">Chicken Tasks</a>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Daily Checklist</h2>
+      <p class="intro">Check off each task as you finish it. Your progress is saved in this browser.</p>
+
+      <div class="task-progress">
+        <div class="task-progress-top">
+          <strong>Today's progress</strong>
+          <span id="progressText" aria-live="polite">0 of 8 completed</span>
+        </div>
+        <div class="progress-track" role="progressbar" aria-label="Daily tasks completed"
+             aria-valuemin="0" aria-valuemax="8" aria-valuenow="0" id="progressBar">
+          <div id="progressFill" class="progress-fill"></div>
+        </div>
+      </div>
+
+      <div id="taskList" class="task-list">
+        <label class="task-item">
+          <input type="checkbox" data-task="open-coop">
+          <span class="task-checkmark" aria-hidden="true"></span>
+          <span class="task-name">Open the coop</span>
+        </label>
+        <label class="task-item">
+          <input type="checkbox" data-task="let-chickens-out">
+          <span class="task-checkmark" aria-hidden="true"></span>
+          <span class="task-name">Let chickens out</span>
+        </label>
+        <label class="task-item">
+          <input type="checkbox" data-task="clean-coop">
+          <span class="task-checkmark" aria-hidden="true"></span>
+          <span class="task-name">Clean the coop</span>
+        </label>
+        <label class="task-item">
+          <input type="checkbox" data-task="check-water">
+          <span class="task-checkmark" aria-hidden="true"></span>
+          <span class="task-name">Check the water</span>
+        </label>
+        <label class="task-item">
+          <input type="checkbox" data-task="check-food">
+          <span class="task-checkmark" aria-hidden="true"></span>
+          <span class="task-name">Check the food</span>
+        </label>
+        <label class="task-item">
+          <input type="checkbox" data-task="chicken-check-in">
+          <span class="task-checkmark" aria-hidden="true"></span>
+          <span class="task-name">Chicken check in</span>
+        </label>
+        <label class="task-item">
+          <input type="checkbox" data-task="put-chickens-away">
+          <span class="task-checkmark" aria-hidden="true"></span>
+          <span class="task-name">Put chickens away</span>
+        </label>
+        <label class="task-item">
+          <input type="checkbox" data-task="put-chickens-to-bed">
+          <span class="task-checkmark" aria-hidden="true"></span>
+          <span class="task-name">Put chickens to bed</span>
+        </label>
+      </div>
+
+      <div class="task-actions">
+        <button type="button" id="resetTasks">Reset checklist</button>
+        <span id="saveStatus" class="save-status" aria-live="polite">Saved in this browser</span>
+      </div>
+      <p class="task-note">Your checklist is stored locally in this browser. It will remain checked when you come back on this same browser, but it does not sync to other devices.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>My Chicken Wiki · Personal Website</p>
+  </footer>
+
+  <script src="tasks.js"></script>
+</body>
+</html>
